@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T21:38:05.664Z",
+ "updated": "2026-11-28T00:03:22.557Z",
  "roles": {
   "student": "للطالبات",
   "parent": "لأولياء الأمور",
@@ -57,6 +57,18 @@
    "video": "student/recordings.mp4",
    "poster": "student/recordings.jpg",
    "updated": "2026-11-27T19:43:34.302Z"
+  },
+  {
+   "role": "student",
+   "role_label": "للطالبات",
+   "order": 5,
+   "slug": "homework",
+   "title": "حلّي الواجب وسلّميه (وكمان بصوتك)",
+   "description": "إزاي تفتحي واجب المحاضرة، تجاوبي على الأسئلة، تسجّلي إجابة صوتية، وتسلّمي.",
+   "seconds": 82,
+   "video": "student/homework.mp4",
+   "poster": "student/homework.jpg",
+   "updated": "2026-11-27T22:42:28.285Z"
   },
   {
    "role": "student",
@@ -125,10 +137,10 @@
    "slug": "card",
    "title": "كارت الحضور في الفرع",
    "description": "لبنات الفرع: كارتك اللي عليه QR، المساعدة بتمسحه على الباب وحضورك بيتسجّل لوحده.",
-   "seconds": 54,
+   "seconds": 46,
    "video": "student/card.mp4",
    "poster": "student/card.jpg",
-   "updated": "2026-11-27T19:52:42.528Z"
+   "updated": "2026-11-27T23:05:44.708Z"
   },
   {
    "role": "student",
@@ -203,16 +215,28 @@
    "updated": "2026-11-27T20:01:29.954Z"
   },
   {
+   "role": "student",
+   "role_label": "للطالبات",
+   "order": 18,
+   "slug": "study-guide",
+   "title": "دليل المذاكرة: ازاي تذاكري الليفل",
+   "description": "الليفل ده عن إيه، تذاكريه إزاي، ولينكات وفيديوهات مختارة تساعدك — كله جوه المنصة.",
+   "seconds": 59,
+   "video": "student/study-guide.mp4",
+   "poster": "student/study-guide.jpg",
+   "updated": "2026-11-27T22:34:32.503Z"
+  },
+  {
    "role": "parent",
    "role_label": "لأولياء الأمور",
    "order": 1,
    "slug": "01-home",
    "title": "الرئيسية والتقرير الأسبوعي",
    "description": "أول صفحة لولية الأمر: كارت بنتك، المطلوب منها دلوقتي، والتقرير الأسبوعي اللي تقدري تبعتيه واتساب.",
-   "seconds": 59,
+   "seconds": 60,
    "video": "parent/01-home.mp4",
    "poster": "parent/01-home.jpg",
-   "updated": "2026-11-27T20:04:16.381Z"
+   "updated": "2026-11-27T23:07:41.698Z"
   },
   {
    "role": "parent",
@@ -221,10 +245,10 @@
    "slug": "02-journey",
    "title": "رحلة بنتك في الليفل",
    "description": "تشوفي بنتك وصلت لفين: الليفلات، طريق الليفل محاضرة محاضرة، واللي خلّصته من كل محاضرة.",
-   "seconds": 64,
+   "seconds": 54,
    "video": "parent/02-journey.mp4",
    "poster": "parent/02-journey.jpg",
-   "updated": "2026-11-27T20:06:01.705Z"
+   "updated": "2026-11-27T23:09:16.935Z"
   },
   {
    "role": "parent",
@@ -233,10 +257,10 @@
    "slug": "03-lectures",
    "title": "المحاضرات والمحاضرات المسجّلة",
    "description": "مواعيد محاضرات بنتك وحضورها، ملفات المحاضرات، وإزاي تتفرج على التسجيل ولما يكون مقفول ليه.",
-   "seconds": 86,
+   "seconds": 67,
    "video": "parent/03-lectures.mp4",
    "poster": "parent/03-lectures.jpg",
-   "updated": "2026-11-27T20:08:20.331Z"
+   "updated": "2026-11-27T23:11:11.806Z"
   },
   {
    "role": "parent",
@@ -245,10 +269,10 @@
    "slug": "04-homework",
    "title": "حالة واجبات بنتك",
    "description": "تعرفي أنهي واجب اتسلّم واتصحح، وأنهي لسه، وآخر ميعاد، وتشوفي تصحيح المدرّسة.",
-   "seconds": 75,
+   "seconds": 56,
    "video": "parent/04-homework.mp4",
    "poster": "parent/04-homework.jpg",
-   "updated": "2026-11-27T20:10:21.836Z"
+   "updated": "2026-11-27T23:12:51.889Z"
   },
   {
    "role": "parent",
@@ -257,10 +281,10 @@
    "slug": "05-exams",
    "title": "الامتحانات والدرجات",
    "description": "إمتى امتحان آخر الليفل بيفتح وإيه المطلوب قبله، وإزاي تقري درجات بنتك ونتيجتها.",
-   "seconds": 69,
+   "seconds": 49,
    "video": "parent/05-exams.mp4",
    "poster": "parent/05-exams.jpg",
-   "updated": "2026-11-27T20:12:13.557Z"
+   "updated": "2026-11-27T23:14:17.564Z"
   },
   {
    "role": "parent",
@@ -269,10 +293,10 @@
    "slug": "06-mistakes",
    "title": "أخطاء بنتك وإزاي تراجعوها",
    "description": "الأسئلة اللي بنتك غلطت فيها في الواجبات والامتحانات، وإزاي تتدرّب عليها لحد ما تتقنها.",
-   "seconds": 58,
+   "seconds": 48,
    "video": "parent/06-mistakes.mp4",
    "poster": "parent/06-mistakes.jpg",
-   "updated": "2026-11-27T20:13:48.267Z"
+   "updated": "2026-11-27T23:16:05.364Z"
   },
   {
    "role": "parent",
@@ -281,10 +305,10 @@
    "slug": "07-certificates",
    "title": "الشهادات وكشف الدرجات",
    "description": "تشوفي شهادة بنتك بعد ما تخلّص الليفل، تنزّليها PDF، وتنزّلي كشف الدرجات وتشاركيها.",
-   "seconds": 65,
+   "seconds": 56,
    "video": "parent/07-certificates.mp4",
    "poster": "parent/07-certificates.jpg",
-   "updated": "2026-11-27T20:15:36.636Z"
+   "updated": "2026-11-27T23:17:57.247Z"
   },
   {
    "role": "parent",
@@ -293,10 +317,10 @@
    "slug": "08-card",
    "title": "كارت حضور بنتك في الفرع",
    "description": "كارت الـ QR اللي بنتك بتسجّل بيه حضورها على باب الفرع: تعرضيه، تطبعيه، ولو ضاع تعملي إيه.",
-   "seconds": 76,
+   "seconds": 68,
    "video": "parent/08-card.mp4",
    "poster": "parent/08-card.jpg",
-   "updated": "2026-11-27T20:17:42.646Z"
+   "updated": "2026-11-27T23:20:08.838Z"
   },
   {
    "role": "parent",
@@ -305,10 +329,10 @@
    "slug": "09-payments",
    "title": "المدفوعات ورفع إيصال التحويل",
    "description": "تعرفي اتدفع كام وفاضل كام وميعاد القسط، وترفعي صورة إيصال فودافون كاش أو إنستاباي.",
-   "seconds": 75,
+   "seconds": 65,
    "video": "parent/09-payments.mp4",
    "poster": "parent/09-payments.jpg",
-   "updated": "2026-11-27T20:19:43.635Z"
+   "updated": "2026-11-27T23:22:22.605Z"
   },
   {
    "role": "parent",
@@ -317,10 +341,22 @@
    "slug": "10-packages",
    "title": "الباقات والأسعار",
    "description": "باقات الأكاديمية وأسعارها، الفرق بينها، وإزاي تشتركي أو تجدّدي مع المتابعة.",
-   "seconds": 53,
+   "seconds": 44,
    "video": "parent/10-packages.mp4",
    "poster": "parent/10-packages.jpg",
-   "updated": "2026-11-27T20:21:13.011Z"
+   "updated": "2026-11-27T23:24:08.287Z"
+  },
+  {
+   "role": "parent",
+   "role_label": "لأولياء الأمور",
+   "order": 11,
+   "slug": "11-chats",
+   "title": "المحادثات مع المدرّسة",
+   "description": "تعملي باسورد للشات، تكلّمي مدرّسة بنتك، وتبعتي رسالة مستعجلة للإدارة.",
+   "seconds": 77,
+   "video": "parent/11-chats.mp4",
+   "poster": "parent/11-chats.jpg",
+   "updated": "2026-11-27T23:26:35.268Z"
   },
   {
    "role": "parent",
@@ -329,10 +365,10 @@
    "slug": "12-notifications",
    "title": "الإشعارات وصوت التنبيهات",
    "description": "الإشعارات بتوصلك فين، تشغّلي صوت التنبيه، إشعارات الموبايل، ووضع النوم.",
-   "seconds": 77,
+   "seconds": 68,
    "video": "parent/12-notifications.mp4",
    "poster": "parent/12-notifications.jpg",
-   "updated": "2026-11-27T20:24:39.296Z"
+   "updated": "2026-11-27T23:51:35.529Z"
   },
   {
    "role": "parent",
@@ -341,10 +377,10 @@
    "slug": "13-profile",
    "title": "البيانات والأجهزة",
    "description": "بيانات بنتك وبياناتك، اللي تقدري تغيّريه بنفسك، الباسورد، والأجهزة اللي حسابك مفتوح عليها.",
-   "seconds": 100,
+   "seconds": 84,
    "video": "parent/13-profile.mp4",
    "poster": "parent/13-profile.jpg",
-   "updated": "2026-11-27T20:27:18.932Z"
+   "updated": "2026-11-27T23:30:45.568Z"
   },
   {
    "role": "parent",
@@ -353,10 +389,10 @@
    "slug": "14-study-guide",
    "title": "إزاي بنتك تذاكر الليفل",
    "description": "دليل مذاكرة الليفل: الليفل فيه إيه، إزاي تذاكره، واللينكات والفيديوهات اللي تساعدها.",
-   "seconds": 78,
+   "seconds": 63,
    "video": "parent/14-study-guide.mp4",
    "poster": "parent/14-study-guide.jpg",
-   "updated": "2026-11-27T20:29:24.086Z"
+   "updated": "2026-11-27T23:33:14.314Z"
   },
   {
    "role": "instructor",
@@ -385,6 +421,18 @@
   {
    "role": "instructor",
    "role_label": "للمدرّسات",
+   "order": 3,
+   "slug": "start-lecture",
+   "title": "ابدئي المحاضرة وسجّلي الحضور",
+   "description": "«ابدئي المحاضرة» من الرئيسية، وبعدين كشف الحضور: بالكاميرا، أو بكود البنت، أو بالأزرار، و«احفظي الحضور».",
+   "seconds": 76,
+   "video": "instructor/start-lecture.mp4",
+   "poster": "instructor/start-lecture.jpg",
+   "updated": "2026-11-27T22:14:00.592Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
    "order": 4,
    "slug": "lecture-recording",
    "title": "ارفعي تسجيل المحاضرة",
@@ -393,6 +441,18 @@
    "video": "instructor/lecture-recording.mp4",
    "poster": "instructor/lecture-recording.jpg",
    "updated": "2026-11-27T20:35:47.607Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
+   "order": 5,
+   "slug": "content-readonly",
+   "title": "محتوى الليفلات: تشوفي واجب كل محاضرة",
+   "description": "واجبات ومحتوى كل ليفل زي ما الإدارة جهزته (للاطلاع)، ومنين تعدّلي نسخة جروبك.",
+   "seconds": 51,
+   "video": "instructor/content-readonly.mp4",
+   "poster": "instructor/content-readonly.jpg",
+   "updated": "2026-11-27T22:15:32.025Z"
   },
   {
    "role": "instructor",
@@ -417,6 +477,18 @@
    "video": "instructor/group-homework.mp4",
    "poster": "instructor/group-homework.jpg",
    "updated": "2026-11-27T20:40:44.927Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
+   "order": 8,
+   "slug": "grading",
+   "title": "تصحيح الواجب (وكمان التسجيل الصوتي)",
+   "description": "من «التصحيح»: تسمعي إجابة البنت الصوتية، تكتبي الدرجة وتعليق، وتصحّحي الإجابة المكتوبة.",
+   "seconds": 67,
+   "video": "instructor/grading.mp4",
+   "poster": "instructor/grading.jpg",
+   "updated": "2026-11-27T22:17:29.729Z"
   },
   {
    "role": "instructor",
@@ -449,10 +521,10 @@
    "slug": "compliance",
    "title": "ملاحظة الالتزام: إزاي تتجنبيها",
    "description": "يعني إيه «ملاحظة التزام»، وفين بتشوفي المحاضرات اللي فيديوهاتها اتأخرت، وإزاي تردّي على المساعدة.",
-   "seconds": 66,
+   "seconds": 68,
    "video": "instructor/compliance.mp4",
    "poster": "instructor/compliance.jpg",
-   "updated": "2026-11-27T20:46:57.754Z"
+   "updated": "2026-11-27T23:58:58.597Z"
   },
   {
    "role": "instructor",
@@ -485,10 +557,10 @@
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيه",
    "description": "الجرس فوق وصفحة «الإشعارات»: صوت التنبيه، ساعات الهدوء، وتختاري إيه يوصلك جوه المنصة وعلى الموبايل.",
-   "seconds": 49,
+   "seconds": 50,
    "video": "instructor/notifications.mp4",
    "poster": "instructor/notifications.jpg",
-   "updated": "2026-11-27T20:51:36.810Z"
+   "updated": "2026-11-27T23:42:54.099Z"
   },
   {
    "role": "instructor",
@@ -501,6 +573,18 @@
    "video": "instructor/devices.mp4",
    "poster": "instructor/devices.jpg",
    "updated": "2026-11-27T20:52:51.361Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
+   "order": 16,
+   "slug": "lecture-files",
+   "title": "ضيفي ملف للمحاضرة",
+   "description": "ورقة شغل أو صورة أو صوت للجروب بتاعك: البنات بيشوفوها جوه المنصة بعلامة مائية لما المحاضرة تتفتح.",
+   "seconds": 52,
+   "video": "instructor/lecture-files.mp4",
+   "poster": "instructor/lecture-files.jpg",
+   "updated": "2026-11-27T22:04:09.728Z"
   },
   {
    "role": "moderator",
@@ -641,10 +725,10 @@
    "slug": "reset-requests",
    "title": "طلبات الباسورد: تدّي البنت باسورد مؤقت",
    "description": "بنت نسيت الباسورد؟ اتأكدي إنها هي، اختاري حسابها، واديها باسورد مؤقت تقوليه لها على التليفون.",
-   "seconds": 72,
+   "seconds": 74,
    "video": "moderator/reset-requests.mp4",
    "poster": "moderator/reset-requests.jpg",
-   "updated": "2026-11-27T21:14:23.730Z"
+   "updated": "2026-11-27T21:56:58.405Z"
   },
   {
    "role": "moderator",
@@ -673,14 +757,26 @@
   {
    "role": "moderator",
    "role_label": "للمساعدات",
+   "order": 15,
+   "slug": "chats",
+   "title": "المحادثات ورسالة الطوارئ للإدارة",
+   "description": "تردّي على البنات والأمهات، تبدئي محادثة، تتابعي البلاغات، وتبعتي للإدارة لو فيه حاجة مستعجلة.",
+   "seconds": 79,
+   "video": "moderator/chats.mp4",
+   "poster": "moderator/chats.jpg",
+   "updated": "2026-11-28T00:01:57.592Z"
+  },
+  {
+   "role": "moderator",
+   "role_label": "للمساعدات",
    "order": 16,
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيهات",
    "description": "إيه اللي بيوصلك وإمتى، الرنّة لما توصلك رسالة، إشعارات الموبايل، ووضع النوم.",
-   "seconds": 63,
+   "seconds": 64,
    "video": "moderator/notifications.mp4",
    "poster": "moderator/notifications.jpg",
-   "updated": "2026-11-27T21:21:11.002Z"
+   "updated": "2026-11-27T23:45:36.556Z"
   },
   {
    "role": "admin",
@@ -825,6 +921,18 @@
    "video": "admin/reset-requests.mp4",
    "poster": "admin/reset-requests.jpg",
    "updated": "2026-11-27T19:00:47.997Z"
+  },
+  {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 13,
+   "slug": "announcements",
+   "title": "الإعلانات: رسالة لجروب أو للكل",
+   "description": "تكتبي الإعلان، تختاري يوصل لمين، وتبعتيه دلوقتي أو تجدوليه لميعاد.",
+   "seconds": 66,
+   "video": "admin/announcements.mp4",
+   "poster": "admin/announcements.jpg",
+   "updated": "2026-11-27T22:19:55.378Z"
   },
   {
    "role": "admin",
@@ -1149,6 +1257,102 @@
    "video": "editor/pages-and-links.mp4",
    "poster": "editor/pages-and-links.jpg",
    "updated": "2026-11-27T21:37:26.911Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 8,
+   "slug": "preview-publish",
+   "title": "المعاينة والنشر والخروج",
+   "description": "تشوفي تعديلاتك زي الزوار قبل ما تنشريها، تنشري الصفحة اللي خلصتيها، وتخرجي من التعديل.",
+   "seconds": 67,
+   "video": "editor/preview-publish.mp4",
+   "poster": "editor/preview-publish.jpg",
+   "updated": "2026-11-27T22:39:10.889Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 9,
+   "slug": "kids-reviews",
+   "title": "آراء الأطفال والماميز في صفحة الأطفال",
+   "description": "تضيفي رأي مكتوب أو فيديو أو سكرين واتساب في «أطفالنا بيقولوا إيه؟».",
+   "seconds": 86,
+   "video": "editor/kids-reviews.mp4",
+   "poster": "editor/kids-reviews.jpg",
+   "updated": "2026-11-27T21:42:51.371Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 10,
+   "slug": "contact-card",
+   "title": "كارت «تواصلي معانا» وأرقام التواصل",
+   "description": "تعدّلي كلام كارت الواتساب العائم وصور الفريق، وتعرفي الأرقام واللينكات بتتغيّر منين.",
+   "seconds": 52,
+   "video": "editor/contact-card.mp4",
+   "poster": "editor/contact-card.jpg",
+   "updated": "2026-11-27T21:44:32.848Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 11,
+   "slug": "seo",
+   "title": "SEO الصفحة: شكلها في جوجل وفي المشاركة",
+   "description": "تكتبي عنوان الصفحة ووصفها في جوجل، وتختاري الصورة اللي بتظهر لما حد يشارك اللينك.",
+   "seconds": 68,
+   "video": "editor/seo.mp4",
+   "poster": "editor/seo.jpg",
+   "updated": "2026-11-27T21:46:38.344Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 12,
+   "slug": "revisions",
+   "title": "سجل النسخ والرجوع لنسخة قديمة",
+   "description": "كل نشر بيتحفظ نسخة: تشوفي النسخ القديمة، ترجّعي واحدة، أو ترمي المسودة وترجعي للمنشور.",
+   "seconds": 56,
+   "video": "editor/revisions.mp4",
+   "poster": "editor/revisions.jpg",
+   "updated": "2026-11-27T21:48:25.832Z"
+  },
+  {
+   "role": "writer",
+   "role_label": "لكاتبة المقالات",
+   "order": 1,
+   "slug": "new-article",
+   "title": "إزاي تكتبي مقال جديد",
+   "description": "العنوان والملخص، الفقرات والعناوين، التصنيف وصورة الغلاف، وتحفظيه مسودة.",
+   "seconds": 79,
+   "video": "writer/new-article.mp4",
+   "poster": "writer/new-article.jpg",
+   "updated": "2026-11-27T21:50:50.274Z"
+  },
+  {
+   "role": "writer",
+   "role_label": "لكاتبة المقالات",
+   "order": 2,
+   "slug": "publish-edit-delete",
+   "title": "نشر المقال وتعديله وإخفاؤه ومسحه",
+   "description": "تنشري المقال، ترجعي تعدّلي فيه، تخفيه من الموقع، أو تمسحيه.",
+   "seconds": 65,
+   "video": "writer/publish-edit-delete.mp4",
+   "poster": "writer/publish-edit-delete.jpg",
+   "updated": "2026-11-27T21:52:54.486Z"
+  },
+  {
+   "role": "writer",
+   "role_label": "لكاتبة المقالات",
+   "order": 3,
+   "slug": "notifications",
+   "title": "الإشعارات",
+   "description": "إشعاراتك من الإدارة والمنصة، تفتحيها، تعلّميها مقروءة، وتشغّلي التنبيه على الموبايل.",
+   "seconds": 40,
+   "video": "writer/notifications.mp4",
+   "poster": "writer/notifications.jpg",
+   "updated": "2026-11-27T23:47:10.160Z"
   }
  ]
 }
