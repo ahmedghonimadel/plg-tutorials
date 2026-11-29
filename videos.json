@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:03:22.557Z",
+ "updated": "2026-11-29T19:37:55.680Z",
  "roles": {
   "student": "للطالبات",
   "parent": "لأولياء الأمور",
@@ -173,10 +173,10 @@
    "slug": "chats",
    "title": "المحادثات: مع المدرّسة والجروب والإدارة",
    "description": "تكلّمي المدرّسة والجروب، تبعتي رسالة أو صوت، وتبعتي رسالة طوارئ للإدارة.",
-   "seconds": 54,
+   "seconds": 53,
    "video": "student/chats.mp4",
    "poster": "student/chats.jpg",
-   "updated": "2026-11-27T19:57:14.314Z"
+   "updated": "2026-11-29T19:05:30.747Z"
   },
   {
    "role": "student",
@@ -184,11 +184,11 @@
    "order": 15,
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيه",
-   "description": "تشوفي إشعاراتك، تشغّلي صوت التنبيه وإشعارات الموبايل، وتختاري إيه اللي يوصلك.",
-   "seconds": 53,
+   "description": "تشوفي إشعاراتك وتفلتريها، تعلّميها مقروءة، وتختاري من «إعداداتك» الصوت وإشعارات الموبايل وإيه اللي يوصلك.",
+   "seconds": 54,
    "video": "student/notifications.mp4",
    "poster": "student/notifications.jpg",
-   "updated": "2026-11-27T19:58:46.676Z"
+   "updated": "2026-11-29T15:25:17.998Z"
   },
   {
    "role": "student",
@@ -224,7 +224,7 @@
    "seconds": 59,
    "video": "student/study-guide.mp4",
    "poster": "student/study-guide.jpg",
-   "updated": "2026-11-27T22:34:32.503Z"
+   "updated": "2026-11-29T15:27:05.056Z"
   },
   {
    "role": "parent",
@@ -353,10 +353,10 @@
    "slug": "11-chats",
    "title": "المحادثات مع المدرّسة",
    "description": "تعملي باسورد للشات، تكلّمي مدرّسة بنتك، وتبعتي رسالة مستعجلة للإدارة.",
-   "seconds": 77,
+   "seconds": 74,
    "video": "parent/11-chats.mp4",
    "poster": "parent/11-chats.jpg",
-   "updated": "2026-11-27T23:26:35.268Z"
+   "updated": "2026-11-29T15:29:21.399Z"
   },
   {
    "role": "parent",
@@ -365,10 +365,10 @@
    "slug": "12-notifications",
    "title": "الإشعارات وصوت التنبيهات",
    "description": "الإشعارات بتوصلك فين، تشغّلي صوت التنبيه، إشعارات الموبايل، ووضع النوم.",
-   "seconds": 68,
+   "seconds": 67,
    "video": "parent/12-notifications.mp4",
    "poster": "parent/12-notifications.jpg",
-   "updated": "2026-11-27T23:51:35.529Z"
+   "updated": "2026-11-29T15:31:53.191Z"
   },
   {
    "role": "parent",
@@ -412,11 +412,11 @@
    "order": 2,
    "slug": "my-groups",
    "title": "جروباتي: كل جروب وبناته ومحاضراته",
-   "description": "تشوفي جروباتك الأونلاين والفرع، وتفتحي الجروب: البنات ونسبة حضورهم، ومحاضرات الليفل، والواجبات والدرجات.",
-   "seconds": 65,
+   "description": "تشوفي جروباتك، وتفتحي الجروب: «البنات» ونسبة حضورهم، و«المحاضرات»، و«أدوات الجروب» زي لينك زوم.",
+   "seconds": 68,
    "video": "instructor/my-groups.mp4",
    "poster": "instructor/my-groups.jpg",
-   "updated": "2026-11-27T20:33:01.768Z"
+   "updated": "2026-11-29T15:34:55.092Z"
   },
   {
    "role": "instructor",
@@ -437,10 +437,10 @@
    "slug": "lecture-recording",
    "title": "ارفعي تسجيل المحاضرة",
    "description": "بعد المحاضرة: ترفعي الفيديو أو تحطي لينك يوتيوب/درايف خلال 24 ساعة، والبنات بيلاقوه في «المحاضرات المسجّلة».",
-   "seconds": 65,
+   "seconds": 75,
    "video": "instructor/lecture-recording.mp4",
    "poster": "instructor/lecture-recording.jpg",
-   "updated": "2026-11-27T20:35:47.607Z"
+   "updated": "2026-11-29T15:37:24.608Z"
   },
   {
    "role": "instructor",
@@ -461,10 +461,10 @@
    "slug": "library-upload",
    "title": "ترفعي فيديو المحاضرة في المكتبة",
    "description": "فيديو الشرح بتاع المحاضرة في «المكتبة»: البنات بيذاكروا منه بعد المحاضرة.",
-   "seconds": 56,
+   "seconds": 59,
    "video": "instructor/library-upload.mp4",
    "poster": "instructor/library-upload.jpg",
-   "updated": "2026-11-27T20:38:20.623Z"
+   "updated": "2026-11-29T16:41:01.033Z"
   },
   {
    "role": "instructor",
@@ -473,10 +473,10 @@
    "slug": "group-homework",
    "title": "عدّلي واجب جروبك: أسئلة وصورة من الكتاب",
    "description": "من «واجبات الجروب» → «عدّلي»: تضيفي أسئلة بأنواعها (اختيار، تسجيل صوتي…) وصفحة من الكتاب، وتشوفيه زي البنت.",
-   "seconds": 86,
+   "seconds": 85,
    "video": "instructor/group-homework.mp4",
    "poster": "instructor/group-homework.jpg",
-   "updated": "2026-11-27T20:40:44.927Z"
+   "updated": "2026-11-29T16:43:16.623Z"
   },
   {
    "role": "instructor",
@@ -484,11 +484,11 @@
    "order": 8,
    "slug": "grading",
    "title": "تصحيح الواجب (وكمان التسجيل الصوتي)",
-   "description": "من «التصحيح»: تسمعي إجابة البنت الصوتية، تكتبي الدرجة وتعليق، وتصحّحي الإجابة المكتوبة.",
-   "seconds": 67,
+   "description": "من «التصحيح»: الطابور جنب شاشة التصحيح، تسمعي إجابة البنت الصوتية، تحطي الدرجة وتعليق، وتروحي للي بعدها.",
+   "seconds": 63,
    "video": "instructor/grading.mp4",
    "poster": "instructor/grading.jpg",
-   "updated": "2026-11-27T22:17:29.729Z"
+   "updated": "2026-11-29T16:45:02.573Z"
   },
   {
    "role": "instructor",
@@ -509,10 +509,10 @@
    "slug": "lecture-checks",
    "title": "مراجعة المحاضرات: أكّدي المحاضرة اللي نسيتي تبدئيها",
    "description": "لو نسيتي «ابدئي» المحاضرة مش بتتحسب في ساعاتك: أكّديها «اتعملت» من «مراجعة المحاضرات» خلال أسبوع.",
-   "seconds": 49,
+   "seconds": 58,
    "video": "instructor/lecture-checks.mp4",
    "poster": "instructor/lecture-checks.jpg",
-   "updated": "2026-11-27T20:45:00.073Z"
+   "updated": "2026-11-29T16:46:37.361Z"
   },
   {
    "role": "instructor",
@@ -521,10 +521,10 @@
    "slug": "compliance",
    "title": "ملاحظة الالتزام: إزاي تتجنبيها",
    "description": "يعني إيه «ملاحظة التزام»، وفين بتشوفي المحاضرات اللي فيديوهاتها اتأخرت، وإزاي تردّي على المساعدة.",
-   "seconds": 68,
+   "seconds": 65,
    "video": "instructor/compliance.mp4",
    "poster": "instructor/compliance.jpg",
-   "updated": "2026-11-27T23:58:58.597Z"
+   "updated": "2026-11-29T16:48:30.350Z"
   },
   {
    "role": "instructor",
@@ -532,11 +532,11 @@
    "order": 12,
    "slug": "timesheet",
    "title": "ساعاتي: كشف ساعات الشهر",
-   "description": "كام محاضرة وكام ساعة الشهر ده، ووقت بداية ونهاية كل محاضرة، وتنزيل الكشف Excel أو PDF.",
-   "seconds": 41,
+   "description": "كام محاضرة وكام ساعة الشهر ده، وقت «دخلت/خرجت» وحالة التسجيل، وفاتورة الساعات PDF أو Excel.",
+   "seconds": 43,
    "video": "instructor/timesheet.mp4",
    "poster": "instructor/timesheet.jpg",
-   "updated": "2026-11-27T20:48:12.065Z"
+   "updated": "2026-11-29T17:38:07.354Z"
   },
   {
    "role": "instructor",
@@ -545,10 +545,10 @@
    "slug": "chats",
    "title": "المحادثات: جروباتك والبنات وأولياء الأمور",
    "description": "تردّي على شات الجروب وعلى البنات وأولياء الأمور، وتبدئي محادثة جديدة أو تبعتي للإدارة.",
-   "seconds": 70,
+   "seconds": 71,
    "video": "instructor/chats.mp4",
    "poster": "instructor/chats.jpg",
-   "updated": "2026-11-27T20:50:06.749Z"
+   "updated": "2026-11-29T16:50:23.745Z"
   },
   {
    "role": "instructor",
@@ -557,10 +557,10 @@
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيه",
    "description": "الجرس فوق وصفحة «الإشعارات»: صوت التنبيه، ساعات الهدوء، وتختاري إيه يوصلك جوه المنصة وعلى الموبايل.",
-   "seconds": 50,
+   "seconds": 56,
    "video": "instructor/notifications.mp4",
    "poster": "instructor/notifications.jpg",
-   "updated": "2026-11-27T23:42:54.099Z"
+   "updated": "2026-11-29T16:52:00.965Z"
   },
   {
    "role": "instructor",
@@ -581,10 +581,34 @@
    "slug": "lecture-files",
    "title": "ضيفي ملف للمحاضرة",
    "description": "ورقة شغل أو صورة أو صوت للجروب بتاعك: البنات بيشوفوها جوه المنصة بعلامة مائية لما المحاضرة تتفتح.",
-   "seconds": 52,
+   "seconds": 55,
    "video": "instructor/lecture-files.mp4",
    "poster": "instructor/lecture-files.jpg",
-   "updated": "2026-11-27T22:04:09.728Z"
+   "updated": "2026-11-29T16:53:32.037Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
+   "order": 17,
+   "slug": "help-videos",
+   "title": "فيديوهات الشرح للمدرّسات",
+   "description": "مكتبة فيديوهات قصيرة من غير صوت لكل حاجة بتعمليها: ابدئي من هنا، البحث، وتشغيل الفيديو.",
+   "seconds": 61,
+   "video": "instructor/help-videos.mp4",
+   "poster": "instructor/help-videos.jpg",
+   "updated": "2026-11-29T17:40:01.588Z"
+  },
+  {
+   "role": "instructor",
+   "role_label": "للمدرّسات",
+   "order": 18,
+   "slug": "views",
+   "title": "المشاهدات: مين اتفرجت في جروباتك",
+   "description": "لوحة المشاهدات لجروباتك: مين ما اتفرجتش، مين اتفرجت جزء، ومين خلّصت — بالمحاضرة أو بالبنت.",
+   "seconds": 58,
+   "video": "instructor/views.mp4",
+   "poster": "instructor/views.jpg",
+   "updated": "2026-11-29T17:41:44.692Z"
   },
   {
    "role": "moderator",
@@ -627,12 +651,12 @@
    "role_label": "للمساعدات",
    "order": 4,
    "slug": "waiting",
-   "title": "«مستنيين جروب»: تلاقي لكل بنت جروبها",
-   "description": "مين مستنية جروب ومن إمتى، الجروبات اللي تناسب كل واحدة، وتبعتيلها أو تفعّليها على طول.",
-   "seconds": 65,
+   "title": "«مستنيين جروب»: تحطّي كل بنت في جروبها",
+   "description": "البنات المستنيين متقسّمين باللغة والمستوى، وجروباتك اللي فيها مكان فوق: اسحبي البنت على جروبها وفعّليها.",
+   "seconds": 62,
    "video": "moderator/waiting.mp4",
    "poster": "moderator/waiting.jpg",
-   "updated": "2026-11-27T21:00:50.471Z"
+   "updated": "2026-11-29T19:30:57.503Z"
   },
   {
    "role": "moderator",
@@ -641,10 +665,10 @@
    "slug": "new-group",
    "title": "تعملي جروب جديد وتختاري بناته",
    "description": "الليفل والمدرّسة والأيام والمعاد، وتختاري البنات المستنيين — والمحاضرات بتتعمل لوحدها.",
-   "seconds": 56,
+   "seconds": 67,
    "video": "moderator/new-group.mp4",
    "poster": "moderator/new-group.jpg",
-   "updated": "2026-11-27T21:02:26.760Z"
+   "updated": "2026-11-29T17:44:20.472Z"
   },
   {
    "role": "moderator",
@@ -652,11 +676,11 @@
    "order": 6,
    "slug": "activate",
    "title": "تفعّلي بنت في الجروب وتسجّلي دفعها",
-   "description": "برقم موبايلها: سعر الليفل، الخصم، دفعت كام، والباقي مستحق أو أقساط بمواعيدها.",
-   "seconds": 64,
+   "description": "من «أدوات الجروب» برقم موبايلها: سعر الليفل، الخصم، دفعت كام، والباقي مستحق أو أقساط بمواعيدها.",
+   "seconds": 76,
    "video": "moderator/activate.mp4",
    "poster": "moderator/activate.jpg",
-   "updated": "2026-11-27T21:04:14.414Z"
+   "updated": "2026-11-29T17:46:41.364Z"
   },
   {
    "role": "moderator",
@@ -665,10 +689,10 @@
    "slug": "receipts",
    "title": "تراجعي إيصالات التحويل وتعتمديها",
    "description": "إيصالات بنات جروباتك: تقارني الصورة بالبيانات، تكتبي المبلغ اللي وصل، وتعتمدي أو ترفضي بسبب.",
-   "seconds": 67,
+   "seconds": 70,
    "video": "moderator/receipts.mp4",
    "poster": "moderator/receipts.jpg",
-   "updated": "2026-11-27T21:06:11.075Z"
+   "updated": "2026-11-29T17:48:45.675Z"
   },
   {
    "role": "moderator",
@@ -676,11 +700,11 @@
    "order": 8,
    "slug": "transfers",
    "title": "تحويلات فودافون كاش وإنستاباي لجروباتك",
-   "description": "كل تحويل وصل لبنات جروباتك بالشهر: مين دفعت كام، مين حوّل، الرقم المرجعي، ومين اعتمدته.",
-   "seconds": 56,
+   "description": "كل تحويل وصل لبنات جروباتك بالشهر: مين دفعت، مين حوّل، الرقم المرجعي، ومين اعتمدته، وإيصاله PDF.",
+   "seconds": 61,
    "video": "moderator/transfers.mp4",
    "poster": "moderator/transfers.jpg",
-   "updated": "2026-11-27T21:07:48.543Z"
+   "updated": "2026-11-29T17:50:32.313Z"
   },
   {
    "role": "moderator",
@@ -688,11 +712,11 @@
    "order": 9,
    "slug": "deferrals",
    "title": "تأجّلي بنت وترجّعيها لجروب",
-   "description": "بنت هتغيب فترة؟ أجّليها لحد يوم بسبب، وتابعي المؤجلين ورجّعيها لجروب على ليفلها.",
-   "seconds": 50,
+   "description": "بنت هتغيب فترة؟ أجّليها لحد يوم بسبب، وتابعي المؤجلين على التقويم ورجّعيها لجروب على ليفلها.",
+   "seconds": 65,
    "video": "moderator/deferrals.mp4",
    "poster": "moderator/deferrals.jpg",
-   "updated": "2026-11-27T21:09:15.186Z"
+   "updated": "2026-11-29T17:52:22.126Z"
   },
   {
    "role": "moderator",
@@ -701,10 +725,10 @@
    "slug": "absent",
    "title": "«غايبين أكتر من شهرين»: ترجّعيهم",
    "description": "البنات اللي بعدوا عن المنصة أكتر من شهرين: آخر نشاط ليهم، تكلّميهم، وترجّعيلهم الوصول.",
-   "seconds": 46,
+   "seconds": 66,
    "video": "moderator/absent.mp4",
    "poster": "moderator/absent.jpg",
-   "updated": "2026-11-27T21:10:36.186Z"
+   "updated": "2026-11-29T17:54:11.787Z"
   },
   {
    "role": "moderator",
@@ -713,10 +737,10 @@
    "slug": "leads",
    "title": "«المهتمات»: تتابعي كل واحدة لحد ما تبدأ",
    "description": "اللي سجّلت من الموقع أو عملت حساب: تكلّميها، تحدّثي حالتها ومستواها، وتكتبي ملحوظة المكالمة.",
-   "seconds": 63,
+   "seconds": 70,
    "video": "moderator/leads.mp4",
    "poster": "moderator/leads.jpg",
-   "updated": "2026-11-27T21:12:25.448Z"
+   "updated": "2026-11-29T17:56:08.331Z"
   },
   {
    "role": "moderator",
@@ -725,10 +749,10 @@
    "slug": "reset-requests",
    "title": "طلبات الباسورد: تدّي البنت باسورد مؤقت",
    "description": "بنت نسيت الباسورد؟ اتأكدي إنها هي، اختاري حسابها، واديها باسورد مؤقت تقوليه لها على التليفون.",
-   "seconds": 74,
+   "seconds": 50,
    "video": "moderator/reset-requests.mp4",
    "poster": "moderator/reset-requests.jpg",
-   "updated": "2026-11-27T21:56:58.405Z"
+   "updated": "2026-11-29T17:57:32.321Z"
   },
   {
    "role": "moderator",
@@ -737,10 +761,10 @@
    "slug": "review-levels",
    "title": "افتحي لها تسجيلات الليفلات اللي فاتت",
    "description": "بنت محتاجة تراجع؟ افتحيلها فيديوهات الليفلات اللي قبل ليفلها من كارتها في الجروب، وتقفليها وقت ما تحبي.",
-   "seconds": 84,
+   "seconds": 86,
    "video": "moderator/review-levels.mp4",
    "poster": "moderator/review-levels.jpg",
-   "updated": "2026-11-27T21:16:38.173Z"
+   "updated": "2026-11-29T17:59:42.977Z"
   },
   {
    "role": "moderator",
@@ -749,10 +773,10 @@
    "slug": "student-file",
    "title": "تتابعي بنت: حضورها وتصحيحها ومشاهداتها",
    "description": "كل اللي تحتاجيه عن أي بنت في جروباتك: كارتها، حضورها في كل محاضرة، فتحت التصحيح ولا لأ، واتفرجت على الفيديوهات قد إيه.",
-   "seconds": 70,
+   "seconds": 67,
    "video": "moderator/student-file.mp4",
    "poster": "moderator/student-file.jpg",
-   "updated": "2026-11-27T21:18:37.835Z"
+   "updated": "2026-11-29T18:01:33.664Z"
   },
   {
    "role": "moderator",
@@ -761,10 +785,10 @@
    "slug": "chats",
    "title": "المحادثات ورسالة الطوارئ للإدارة",
    "description": "تردّي على البنات والأمهات، تبدئي محادثة، تتابعي البلاغات، وتبعتي للإدارة لو فيه حاجة مستعجلة.",
-   "seconds": 79,
+   "seconds": 74,
    "video": "moderator/chats.mp4",
    "poster": "moderator/chats.jpg",
-   "updated": "2026-11-28T00:01:57.592Z"
+   "updated": "2026-11-29T18:03:37.529Z"
   },
   {
    "role": "moderator",
@@ -773,10 +797,34 @@
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيهات",
    "description": "إيه اللي بيوصلك وإمتى، الرنّة لما توصلك رسالة، إشعارات الموبايل، ووضع النوم.",
-   "seconds": 64,
+   "seconds": 63,
    "video": "moderator/notifications.mp4",
    "poster": "moderator/notifications.jpg",
-   "updated": "2026-11-27T23:45:36.556Z"
+   "updated": "2026-11-29T18:05:26.467Z"
+  },
+  {
+   "role": "moderator",
+   "role_label": "للمساعدات",
+   "order": 17,
+   "slug": "violations",
+   "title": "صفحة ملاحظات الالتزام وفلاترها",
+   "description": "تشوفي كل ملاحظات الالتزام على جروباتك بالشهور والحالة، وتكلّمي الميس أو تفتحي المحاضرة.",
+   "seconds": 50,
+   "video": "moderator/violations.mp4",
+   "poster": "moderator/violations.jpg",
+   "updated": "2026-11-29T18:06:53.345Z"
+  },
+  {
+   "role": "moderator",
+   "role_label": "للمساعدات",
+   "order": 90,
+   "slug": "whats-new-2911",
+   "title": "الجديد للمتابعة (28/11): الجروبات الشغالة والإضافة الجماعية",
+   "description": "عمل جروب شغال من قبل المنصة، إضافة بنات كتير مرة واحدة، ومتابعة فلوس جروباتك بس.",
+   "seconds": 117,
+   "video": "moderator/whats-new-2911.mp4",
+   "poster": "moderator/whats-new-2911.jpg",
+   "updated": "2026-11-29T17:09:10.069Z"
   },
   {
    "role": "admin",
@@ -784,11 +832,11 @@
    "order": 1,
    "slug": "overview",
    "title": "النظرة العامة ومطلوب منك النهارده",
-   "description": "أول صفحة بتفتحيها: الأرقام بسرعة، الدوّارة، والحاجات اللي مستنياكي النهارده.",
-   "seconds": 62,
+   "description": "أول صفحة بتفتحيها: أرقام النهارده، محاضرات الأسبوع، البنات فين، والحاجات اللي مستنياكي.",
+   "seconds": 69,
    "video": "admin/overview.mp4",
    "poster": "admin/overview.jpg",
-   "updated": "2026-11-27T18:42:51.205Z"
+   "updated": "2026-11-29T18:09:19.600Z"
   },
   {
    "role": "admin",
@@ -797,22 +845,22 @@
    "slug": "groups",
    "title": "الجروبات: تدوّري، تفلتري، وتفتحي جروب",
    "description": "كل الجروبات في مكان واحد: مين المدرّسة، المواعيد، فاضل كام مكان، وجوه كل جروب.",
-   "seconds": 50,
+   "seconds": 69,
    "video": "admin/groups.mp4",
    "poster": "admin/groups.jpg",
-   "updated": "2026-11-27T18:44:24.650Z"
+   "updated": "2026-11-29T18:11:15.121Z"
   },
   {
    "role": "admin",
    "role_label": "لميس سهيلة والإدارة",
    "order": 3,
    "slug": "waiting",
-   "title": "مستنيين جروب: تعرضي جروب وتفعّلي",
-   "description": "كل اللي مستنية جروب، والجروبات اللي تناسبها، وإزاي تعرضي عليها أو تفعّليها على طول.",
-   "seconds": 49,
+   "title": "مستنيين جروب: اسحبي البنت على جروبها",
+   "description": "كل اللي مستنية جروب متقسّمين باللغة والمستوى، وتحطيها في جروب بسحبة أو بزرار.",
+   "seconds": 54,
    "video": "admin/waiting.mp4",
    "poster": "admin/waiting.jpg",
-   "updated": "2026-11-27T18:45:54.605Z"
+   "updated": "2026-11-29T19:32:55.946Z"
   },
   {
    "role": "admin",
@@ -821,10 +869,10 @@
    "slug": "leads",
    "title": "المهتمات: تتابعي كل واحدة لحد ما تبقى طالبة",
    "description": "اللي سجّلت أو سألت من الموقع: حالتها، تكلّميها، وتحطيها في جروب.",
-   "seconds": 55,
+   "seconds": 56,
    "video": "admin/leads.mp4",
    "poster": "admin/leads.jpg",
-   "updated": "2026-11-27T18:47:35.846Z"
+   "updated": "2026-11-29T18:13:57.757Z"
   },
   {
    "role": "admin",
@@ -833,10 +881,10 @@
    "slug": "receipts",
    "title": "الإيصالات: تراجعي وتعتمدي الدفع",
    "description": "إيصالات التحويل اللي البنات بعتوها: تبصّي عليها، تكتبي المبلغ اللي وصل، وتعتمدي أو ترفضي.",
-   "seconds": 62,
+   "seconds": 66,
    "video": "admin/receipts.mp4",
    "poster": "admin/receipts.jpg",
-   "updated": "2026-11-27T18:49:30.913Z"
+   "updated": "2026-11-29T18:15:48.893Z"
   },
   {
    "role": "admin",
@@ -845,10 +893,10 @@
    "slug": "transfers",
    "title": "التحويلات: فودافون كاش وإنستاباي وكاش الفرع",
    "description": "كل الفلوس اللي دخلت بكل طريقة، شهر بشهر، ومين اعتمدها، وتنزّليها Excel.",
-   "seconds": 53,
+   "seconds": 54,
    "video": "admin/transfers.mp4",
    "poster": "admin/transfers.jpg",
-   "updated": "2026-11-27T18:51:31.631Z"
+   "updated": "2026-11-29T18:17:21.055Z"
   },
   {
    "role": "admin",
@@ -856,11 +904,11 @@
    "order": 7,
    "slug": "finance",
    "title": "المالية: الشهر كله في صفحة واحدة",
-   "description": "اتحصّل كام، الباقي والمتأخر، مرتبات المدرّسات، الصافي، وإحصائيات الدخل.",
-   "seconds": 48,
+   "description": "اتحصّل كام، الباقي والمتأخر، مرتبات المدرّسات، الصافي، وإحصائيات الدخل بالفروع وطرق الدفع.",
+   "seconds": 69,
    "video": "admin/finance.mp4",
    "poster": "admin/finance.jpg",
-   "updated": "2026-11-27T18:53:07.505Z"
+   "updated": "2026-11-29T18:19:17.232Z"
   },
   {
    "role": "admin",
@@ -880,11 +928,11 @@
    "order": 9,
    "slug": "timesheets",
    "title": "كشوف المدرّسات: الساعات والمرتب",
-   "description": "كل مدرّسة: محاضراتها في الشهر، دقايقها، سعرها، والمبلغ — وتنزّليه Excel أو PDF.",
-   "seconds": 49,
+   "description": "كل مدرّسة: محاضراتها في الشهر، ساعاتها، سعرها، والمبلغ — وتنزّليه Excel أو PDF.",
+   "seconds": 58,
    "video": "admin/timesheets.mp4",
    "poster": "admin/timesheets.jpg",
-   "updated": "2026-11-27T18:56:04.710Z"
+   "updated": "2026-11-29T18:20:57.047Z"
   },
   {
    "role": "admin",
@@ -893,10 +941,10 @@
    "slug": "money-who",
    "title": "مين بيشوف الفلوس؟ إنتِ بس",
    "description": "الأدمن والسوبر أدمن مابيشوفوش الإيصالات ولا التحويلات ولا المالية — الفلوس ليكي إنتِ بس.",
-   "seconds": 47,
+   "seconds": 48,
    "video": "admin/money-who.mp4",
    "poster": "admin/money-who.jpg",
-   "updated": "2026-11-27T18:57:26.475Z"
+   "updated": "2026-11-29T18:22:17.514Z"
   },
   {
    "role": "admin",
@@ -905,10 +953,10 @@
    "slug": "accounts",
    "title": "الحسابات والأدوار: حساب موظفة جديدة",
    "description": "تعملي حساب لمدرّسة أو مساعدة، تختاري أدوارها، وتغيّري كلمة مرور أي حد.",
-   "seconds": 61,
+   "seconds": 64,
    "video": "admin/accounts.mp4",
    "poster": "admin/accounts.jpg",
-   "updated": "2026-11-27T18:59:10.027Z"
+   "updated": "2026-11-29T18:24:03.560Z"
   },
   {
    "role": "admin",
@@ -917,10 +965,10 @@
    "slug": "reset-requests",
    "title": "طلبات الباسورد: بنت نسيت كلمة المرور",
    "description": "تتأكدي إنها هي، تديها باسورد مؤقت تقوليه لها، وأول ما تدخل تختار واحد جديد.",
-   "seconds": 56,
+   "seconds": 54,
    "video": "admin/reset-requests.mp4",
    "poster": "admin/reset-requests.jpg",
-   "updated": "2026-11-27T19:00:47.997Z"
+   "updated": "2026-11-29T18:25:34.496Z"
   },
   {
    "role": "admin",
@@ -929,10 +977,10 @@
    "slug": "announcements",
    "title": "الإعلانات: رسالة لجروب أو للكل",
    "description": "تكتبي الإعلان، تختاري يوصل لمين، وتبعتيه دلوقتي أو تجدوليه لميعاد.",
-   "seconds": 66,
+   "seconds": 69,
    "video": "admin/announcements.mp4",
    "poster": "admin/announcements.jpg",
-   "updated": "2026-11-27T22:19:55.378Z"
+   "updated": "2026-11-29T18:27:32.579Z"
   },
   {
    "role": "admin",
@@ -944,7 +992,7 @@
    "seconds": 84,
    "video": "admin/audit.mp4",
    "poster": "admin/audit.jpg",
-   "updated": "2026-11-27T19:04:28.977Z"
+   "updated": "2026-11-29T18:29:51.819Z"
   },
   {
    "role": "admin",
@@ -953,10 +1001,10 @@
    "slug": "library",
    "title": "مكتبة المحاضرات المسجّلة",
    "description": "فيديوهات كل ليفل للمذاكرة والأوفلاين: إيه اللي اترفع، وإيه اللي ناقص.",
-   "seconds": 49,
+   "seconds": 53,
    "video": "admin/library.mp4",
    "poster": "admin/library.jpg",
-   "updated": "2026-11-27T19:05:58.906Z"
+   "updated": "2026-11-29T19:08:34.498Z"
   },
   {
    "role": "admin",
@@ -964,11 +1012,11 @@
    "order": 16,
    "slug": "views",
    "title": "المشاهدات: مين اتفرجت على المحاضرة",
-   "description": "لكل جروب ومحاضرة: مين اتفرجت، قد إيه، وإمتى — من المنصة نفسها.",
-   "seconds": 41,
+   "description": "لكل جروب ومحاضرة: مين ما اتفرجتش، مين اتفرجت جزء، ومين خلّصت — من المنصة نفسها.",
+   "seconds": 57,
    "video": "admin/views.mp4",
    "poster": "admin/views.jpg",
-   "updated": "2026-11-27T19:07:11.254Z"
+   "updated": "2026-11-29T18:32:35.245Z"
   },
   {
    "role": "admin",
@@ -976,11 +1024,11 @@
    "order": 18,
    "slug": "reviews",
    "title": "التصحيح: الواجبات والامتحانات المستنية",
-   "description": "كل اللي مستني درجة في مكان واحد، تفلتريه وتفتحيه وتصحّحيه.",
-   "seconds": 36,
+   "description": "كل اللي مستني درجة في طابور واحد، وجنبه شاشة التصحيح نفسها.",
+   "seconds": 55,
    "video": "admin/reviews.mp4",
    "poster": "admin/reviews.jpg",
-   "updated": "2026-11-27T19:08:16.450Z"
+   "updated": "2026-11-29T18:34:08.407Z"
   },
   {
    "role": "admin",
@@ -988,11 +1036,11 @@
    "order": 19,
    "slug": "lecture-checks",
    "title": "مراجعة المحاضرات: تأكيد اللي اتعمل",
-   "description": "محاضرات ماحدش داس فيها «ابدئي» أو حضورها ما اتسجلش — تأكّديها عشان تتحسب صح.",
-   "seconds": 47,
+   "description": "محاضرات ماحدش داس فيها «ابدئي» أو حضورها اتقفل من غير ما يتسجل — تأكّديها عشان تتحسب صح.",
+   "seconds": 55,
    "video": "admin/lecture-checks.mp4",
    "poster": "admin/lecture-checks.jpg",
-   "updated": "2026-11-27T19:09:43.193Z"
+   "updated": "2026-11-29T18:35:44.096Z"
   },
   {
    "role": "admin",
@@ -1001,10 +1049,10 @@
    "slug": "violations",
    "title": "ملاحظات الالتزام: تسجيلات اتأخرت",
    "description": "المدرّسة عندها 24 ساعة ترفع التسجيل — لو اتأخرت بتتسجّل ملاحظة هنا وتوصلك.",
-   "seconds": 48,
+   "seconds": 51,
    "video": "admin/violations.mp4",
    "poster": "admin/violations.jpg",
-   "updated": "2026-11-27T19:11:13.581Z"
+   "updated": "2026-11-29T18:37:13.791Z"
   },
   {
    "role": "admin",
@@ -1016,7 +1064,7 @@
    "seconds": 66,
    "video": "admin/catalog.mp4",
    "poster": "admin/catalog.jpg",
-   "updated": "2026-11-27T19:13:07.747Z"
+   "updated": "2026-11-29T18:39:02.208Z"
   },
   {
    "role": "admin",
@@ -1025,10 +1073,10 @@
    "slug": "holidays",
    "title": "الإجازات: المحاضرات بتتنقل لوحدها",
    "description": "تسجّلي عيد أو إجازة، تشوفي المحاضرات اللي هتتنقل قبل ما تأكّدي، والبنات يوصلهم.",
-   "seconds": 52,
+   "seconds": 53,
    "video": "admin/holidays.mp4",
    "poster": "admin/holidays.jpg",
-   "updated": "2026-11-27T19:14:38.195Z"
+   "updated": "2026-11-29T18:40:30.081Z"
   },
   {
    "role": "admin",
@@ -1037,10 +1085,10 @@
    "slug": "rules",
    "title": "قواعد التشغيل: المواعيد والمهل",
    "description": "الدقايق والساعات والأيام اللي المنصة ماشية عليها: زوم، الحضور، القفل، والمهل.",
-   "seconds": 52,
+   "seconds": 57,
    "video": "admin/rules.mp4",
    "poster": "admin/rules.jpg",
-   "updated": "2026-11-27T19:16:09.245Z"
+   "updated": "2026-11-29T18:42:07.784Z"
   },
   {
    "role": "admin",
@@ -1048,11 +1096,11 @@
    "order": 24,
    "slug": "sleep",
    "title": "وضع النوم: من غير إشعارات بالليل",
-   "description": "تحددي ساعات الهدوء للمنصة كلها، وإيه اللي يوصل حتى فيها.",
-   "seconds": 46,
+   "description": "تحددي ساعات الهدوء للمنصة كلها، وإيه اللي يوصل حتى فيها، وتجرّبيها على ليلة عادية.",
+   "seconds": 58,
    "video": "admin/sleep.mp4",
    "poster": "admin/sleep.jpg",
-   "updated": "2026-11-27T19:17:29.001Z"
+   "updated": "2026-11-29T18:43:47.024Z"
   },
   {
    "role": "admin",
@@ -1060,11 +1108,11 @@
    "order": 25,
    "slug": "support",
    "title": "الرسائل الداعمة و«لمين؟»",
-   "description": "رسايل دافية بتظهر للزوار وجوه المنصة، وتختاري كل رسالة توصل لمين.",
-   "seconds": 58,
+   "description": "رسايل دافية بتظهر للزوار وجوه المنصة، بمعاينة حيّة، وتختاري كل رسالة توصل لمين.",
+   "seconds": 74,
    "video": "admin/support.mp4",
    "poster": "admin/support.jpg",
-   "updated": "2026-11-27T19:19:11.728Z"
+   "updated": "2026-11-29T18:45:51.871Z"
   },
   {
    "role": "admin",
@@ -1085,10 +1133,10 @@
    "slug": "certificate-design",
    "title": "تصميم الشهادة",
    "description": "النصوص والإمضاء واللوجو والألوان، وتشوفي الشهادة قدامك قبل ما تحفظي.",
-   "seconds": 59,
+   "seconds": 71,
    "video": "admin/certificate-design.mp4",
    "poster": "admin/certificate-design.jpg",
-   "updated": "2026-11-27T19:22:18.123Z"
+   "updated": "2026-11-29T18:47:48.284Z"
   },
   {
    "role": "admin",
@@ -1096,11 +1144,11 @@
    "order": 28,
    "slug": "notifications",
    "title": "الإشعارات وصوت التنبيه",
-   "description": "إيه اللي يوصلك وفين، صوت التنبيه، وساعات هدوء خاصة بيكي.",
-   "seconds": 44,
+   "description": "إشعاراتك مفلترة بالنوع، وإيه اللي يوصلك وفين، صوت التنبيه، وساعات هدوء خاصة بيكي.",
+   "seconds": 62,
    "video": "admin/notifications.mp4",
    "poster": "admin/notifications.jpg",
-   "updated": "2026-11-27T19:23:37.659Z"
+   "updated": "2026-11-29T18:49:29.968Z"
   },
   {
    "role": "admin",
@@ -1113,6 +1161,54 @@
    "video": "admin/switch-role.mp4",
    "poster": "admin/switch-role.jpg",
    "updated": "2026-11-27T19:25:08.893Z"
+  },
+  {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 30,
+   "slug": "deferrals",
+   "title": "المؤجلين: التقويم ورجوع البنات",
+   "description": "كل البنات المؤجلة على تقويم واحد: تفلتري باللي خلص أو قرّب، تشوفي تفاصيلها، وترجّعيها لجروب.",
+   "seconds": 48,
+   "video": "admin/deferrals.mp4",
+   "poster": "admin/deferrals.jpg",
+   "updated": "2026-11-29T18:50:53.886Z"
+  },
+  {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 31,
+   "slug": "absent",
+   "title": "غايبين أكتر من شهرين: تطمني وترجّعيهم",
+   "description": "البنات اللي غابوا عن المنصة أكتر من شهرين: فرز بمدة الغياب، رسالة الواتساب، وإرجاع الوصول.",
+   "seconds": 52,
+   "video": "admin/absent.mp4",
+   "poster": "admin/absent.jpg",
+   "updated": "2026-11-29T18:52:22.699Z"
+  },
+  {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 32,
+   "slug": "week-board",
+   "title": "الأسبوع ده: جدول المحاضرات ولينك زوم",
+   "description": "لوحة «الأسبوع ده» في النظرة العامة: ألوان المحاضرات، تأكيد اللي اتعملت، ونسخ لينك زوم.",
+   "seconds": 51,
+   "video": "admin/week-board.mp4",
+   "poster": "admin/week-board.jpg",
+   "updated": "2026-11-29T18:53:50.471Z"
+  },
+  {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 34,
+   "slug": "packages-on-page",
+   "title": "تعديل الباقات من صفحة «الباقات»",
+   "description": "إزاي الإدارة تعدّل كلام الباقة وترتيبها مباشرة من صفحة الباقات في وضع التعديل.",
+   "seconds": 65,
+   "video": "admin/packages-on-page.mp4",
+   "poster": "admin/packages-on-page.jpg",
+   "updated": "2026-11-29T19:36:19.346Z"
   },
   {
    "role": "admin",
@@ -1175,6 +1271,18 @@
    "updated": "2026-11-27T19:37:03.032Z"
   },
   {
+   "role": "admin",
+   "role_label": "لميس سهيلة والإدارة",
+   "order": 90,
+   "slug": "whats-new-2911",
+   "title": "الجديد لميس سهيلة (28/11): البنات فين والدخل والساعات والجروبات",
+   "description": "«البنات فين؟»، «إحصائيات الدخل»، «كشوف المدرّسات» وفاتورة الساعات، والجروب الشغال من قبل المنصة.",
+   "seconds": 211,
+   "video": "admin/whats-new-2911.mp4",
+   "poster": "admin/whats-new-2911.jpg",
+   "updated": "2026-11-29T17:28:33.122Z"
+  },
+  {
    "role": "editor",
    "role_label": "لمحررة الموقع",
    "order": 1,
@@ -1216,11 +1324,11 @@
    "order": 4,
    "slug": "list-item",
    "title": "إزاي تزوّدي كارت أو عنصر في قايمة",
-   "description": "تضيفي عنصر جديد لقايمة الكروت، تكتبي كلامه، وتحركيه أو تمسحيه.",
-   "seconds": 67,
+   "description": "تضيفي عنصر جديد لقايمة الكروت، تكتبي كلامه، وتحركيه أو تخفيه أو تمسحيه.",
+   "seconds": 72,
    "video": "editor/list-item.mp4",
    "poster": "editor/list-item.jpg",
-   "updated": "2026-11-27T21:31:25.520Z"
+   "updated": "2026-11-29T19:10:34.478Z"
   },
   {
    "role": "editor",
@@ -1319,6 +1427,42 @@
    "updated": "2026-11-27T21:48:25.832Z"
   },
   {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 13,
+   "slug": "video-in-image",
+   "title": "فيديو مكان الصورة",
+   "description": "في الصور اللي ينفع فيها، تحطي فيديو يوتيوب أو Google Drive أو فيديو مرفوع بدل الصورة.",
+   "seconds": 58,
+   "video": "editor/video-in-image.mp4",
+   "poster": "editor/video-in-image.jpg",
+   "updated": "2026-11-29T18:58:40.097Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 14,
+   "slug": "course-cards",
+   "title": "كروت «دوراتنا» في الصفحة الرئيسية",
+   "description": "تعدّلي كلام وصورة كروت اللغات والبرامج في الرئيسية، وتخفيها أو تظهريها.",
+   "seconds": 49,
+   "video": "editor/course-cards.mp4",
+   "poster": "editor/course-cards.jpg",
+   "updated": "2026-11-29T19:00:04.075Z"
+  },
+  {
+   "role": "editor",
+   "role_label": "لمحررة الموقع",
+   "order": 16,
+   "slug": "corporate",
+   "title": "صفحة الشركات والتعديل في مكانها",
+   "description": "كارت الشركات في الرئيسية بيفتح /corporate، وتعدّلي كروت الصفحة وصندوق الواتساب في مكانهم.",
+   "seconds": 52,
+   "video": "editor/corporate.mp4",
+   "poster": "editor/corporate.jpg",
+   "updated": "2026-11-29T19:01:32.705Z"
+  },
+  {
    "role": "writer",
    "role_label": "لكاتبة المقالات",
    "order": 1,
@@ -1352,7 +1496,7 @@
    "seconds": 40,
    "video": "writer/notifications.mp4",
    "poster": "writer/notifications.jpg",
-   "updated": "2026-11-27T23:47:10.160Z"
+   "updated": "2026-11-29T19:02:46.029Z"
   }
  ]
 }
